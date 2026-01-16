@@ -1,0 +1,92 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #00111a, #000);
+  color: #e0f7fa;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 238, 255, 0.25);
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.container p {
+  font-size: 20px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+.container button {
+  background: linear-gradient(90deg, #00e5ff, #29b6f6);
+  color: #000;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.container button:hover {
+  background: linear-gradient(90deg, #00bcd4, #0288d1);
+  transform: scale(1.05);
+}
+
+.container-1 {
+  margin-top: 35px;
+  background: rgba(0, 238, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px 10px;
+}
+
+
+.container-1 h1 {
+  font-size: 50px;
+  color: #fff;
+  margin: 10px 0 25px;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+.action-button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.action-button button {
+  background: #00bcd4;
+  border: none;
+  color: #000;
+  font-size: 22px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 238, 255, 0.3);
+}
+
+.action-button button:hover {
+  background: #0097a7;
+  transform: scale(1.1);
+}
